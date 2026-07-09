@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul>
+        <li>South Africa</li>
+        <li>South Korea</li>
+        <li>Mexico</li>
+        <li>Czech Republic</li>
+    </ul>
+    <script>
+        // console.log(document.querySelector("li"));
+        let listItems=document.querySelectorAll("li");
+        for (let nation=0; nation<listItems.length; nation++){
+            console.log(`index:${nation}`,listItems[nation]);
+        }
+
+        
+    </script>
+</body>
+
+</html>

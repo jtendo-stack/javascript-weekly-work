@@ -1,0 +1,20 @@
+//This is my firts comment in javascript 
+/*this is the begining 
+console.log ( "my name is Jemimah")
+console.log("1+1").
+*/
+
+//Data types
+//primitive and non primitive 
+//primitive data types (fundamental datatypes)
+//numbers, strings, booleans, undefined and empty(null)
+
+/* whenever you disect projects you divide them into data types .
+non primitive data types
+objectives, arrays, functions 
+*/
+let name ="jemimah";
+console.log ("my name is jemimah");
+
+let name="jemimah"; //primitive data type of type string ,variable that holds string data .
+let age="25"
